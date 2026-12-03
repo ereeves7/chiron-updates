@@ -1,0 +1,79 @@
+#!/usr/bin/env cwl-runner
+cwlVersion: v1.2
+label: BioBakery MetaPhlAn4 script
+class: CommandLineTool
+
+requirements:
+  - class: InlineJavascriptRequirement
+
+hints:
+  - class: DockerRequirement
+    dockerPull: metaphlan-new:latest
+
+inputs:
+  input_file:
+    label: Path to input file
+    inputBinding:
+      position: 1
+    type: File
+  db_dir:
+    label: Local directory where the database has been installed
+    type: Directory
+    inputBinding:
+      prefix: --bowtie2db
+  db_index:
+    label: Index/name of the database to be used
+    type: string
+    inputBinding:
+      prefix: --index
+  seq_prefix:
+    label: Prefix to give to output files
+    type: string
+  bowtie2_out:
+    inputBinding:
+      prefix: --bowtie2out
+      valueFrom: $(inputs.seq_prefix + '_bowtie2_out.bz2')
+    type: string?
+    default: 'bowtie2_out.bz2'
+  sam_out:
+    inputBinding:
+      prefix: --samout
+      valueFrom: $(inputs.seq_prefix + '.sam.bz2')
+    type: string?
+    default: 'sam.bz2'
+  profile_out:
+    inputBinding:
+      position: 2
+      valueFrom: $(inputs.seq_prefix + '_profile.txt')
+    type: string?
+    default: 'profile.txt'
+  input_type:
+    label: Type of input provided among fastq,fasta,multifasta,multifastq,bowtie2out,or sam
+    inputBinding:
+      prefix: --input_type
+    type: string
+  num_cores:
+    inputBinding:
+      prefix: --nproc
+    type: int
+    default: 2
+
+outputs:
+  out_bowtie2:
+    type: File
+    outputBinding:
+      glob: $('*' +inputs.bowtie2_out)
+  out_sam:
+    type: File
+    outputBinding:
+      glob: $('*' + inputs.sam_out)
+  out_profile:
+    type: File
+    outputBinding:
+      glob: $('*' + inputs.profile_out)
+  out_prefix:
+    type: string
+    outputBinding:
+      outputEval: $(inputs.seq_prefix)
+
+baseCommand: ["metaphlan"]
