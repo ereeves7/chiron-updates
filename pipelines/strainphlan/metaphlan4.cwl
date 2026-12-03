@@ -10,12 +10,24 @@ hints:
   - class: DockerRequirement
     dockerPull: metaphlan-new:latest
 
+arguments:
+  - position: 1
+    valueFrom: |-
+      ${
+        if (inputs.input_files.length < 1 || inputs.input_files.length > 2) {
+          throw new Error("input_files must contain one or two files");
+        }
+        return inputs.input_files.map(function(f) {
+          return f.path;
+        }).join(",");
+      }
+
 inputs:
-  input_file:
-    label: Path to input file
-    inputBinding:
-      position: 1
-    type: File
+  input_files:
+    label: One or two input FASTQ files; if two, they will be treated as paired-end reads from the same sample
+    type:
+      type: array
+      items: File
   db_dir:
     label: Local directory where the database has been installed
     type: Directory
