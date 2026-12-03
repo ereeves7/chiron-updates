@@ -1,16 +1,14 @@
-input_file:
-- class: File
-  path: ../examples/hmp-2026/subsampled1.fq
-- class: File
-  path: ../examples/hmp-2026/subsampled2.fq
+input_files:
+  - class: File
+    path: ../examples/hmp-2026/subsampled_20k_1.fq
+  - class: File
+    path: ../examples/hmp-2026/subsampled_20k_2.fq
 
 db_dir:
   class: Directory
-  path: $HOME/.cache/metaphlan
+  path: /Users/libbyreeves/.cache/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202403
 
-seq_prefix:
-- 'subsampled1'
-- 'subsampled2'
+seq_prefix: "subsampled_20k"
 
 db_index: mpa_vJun23_CHOCOPhlAnSGB_202403
 input_type: fastq

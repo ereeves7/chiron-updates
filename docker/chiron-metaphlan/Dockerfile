@@ -8,5 +8,3 @@ RUN conda install -y \
 
 ENV MPA_DB_DIR=/db
 WORKDIR /work
-
-ENTRYPOINT ["metaphlan"]
