@@ -1,0 +1,19 @@
+db_dir:
+  class: Directory
+  path: /Users/libbyreeves/.cache/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202403
+db_index: mpa_vJun23_CHOCOPhlAnSGB_202403
+input_file_arrays:
+- - class: File
+    path: /Users/libbyreeves/git/chiron-updates/examples/hmp-2026/subsampled_20k_1.fq
+  - class: File
+    path: /Users/libbyreeves/git/chiron-updates/examples/hmp-2026/subsampled_20k_2.fq
+- - class: File
+    path: /Users/libbyreeves/git/chiron-updates/examples/hmp-2026/subsampled_20k_2.fq
+  - class: File
+    path: /Users/libbyreeves/git/chiron-updates/examples/hmp-2026/subsampled_20k_1.fq
+input_type: fastq
+num_cores: 8
+output_file: profile.txt
+seq_prefix:
+- subsampled_20k_1
+- subsampled_20k_2
