@@ -14,17 +14,17 @@ arguments:
   - position: 1
     valueFrom: |-
       ${
-        if (inputs.input_files.length < 1 || inputs.input_files.length > 2) {
-          throw new Error("input_files must contain one or two files");
+        if (inputs.input_file.length < 1) {
+          throw new Error("input_file array must contain at least one file");
         }
-        return inputs.input_files.map(function(f) {
+        return inputs.input_file.map(function(f) {
           return f.path;
         }).join(",");
       }
 
 inputs:
-  input_files:
-    label: One or two input FASTQ files; if two, they will be treated as paired-end reads from the same sample
+  input_file:
+    label: One or more FASTQ files; they will be treated as part of a single sample
     type:
       type: array
       items: File
@@ -60,7 +60,7 @@ inputs:
     type: string?
     default: 'profile.txt'
   input_type:
-    label: Type of input provided among fastq,fasta,multifasta,multifastq,bowtie2out,or sam
+    label: Type of input provided among fastq,fasta,bowtie2out,or sam
     inputBinding:
       prefix: --input_type
     type: string
