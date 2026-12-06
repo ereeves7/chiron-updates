@@ -1,5 +1,5 @@
 #mpa_vJun23_CHOCOPhlAnSGB_202403
-#/opt/conda/bin/metaphlan --bowtie2out subsampled_20k_2_bowtie2_out.bz2 --bowtie2db /var/lib/cwl/stg1d7293d2-e740-4c99-b894-ba537a281cce/mpa_vJun23_CHOCOPhlAnSGB_202403 --index mpa_vJun23_CHOCOPhlAnSGB_202403 --input_type fastq --nproc 8 --samout subsampled_20k_2.sam.bz2 /var/lib/cwl/stgd3e02e75-c640-45ea-afbc-0b2e3d4a5ea8/subsampled_20k_2.fq,/var/lib/cwl/stgfe857d0d-faa1-46a4-8ce4-da029450f2d5/subsampled_20k_1.fq subsampled_20k_2_profile.txt
+#/opt/conda/bin/metaphlan --bowtie2out subsampled_20k_1_bowtie2_out.bz2 --bowtie2db /var/lib/cwl/stg74eab251-d119-4af8-a537-7a8fe62166e2/mpa_vJun23_CHOCOPhlAnSGB_202403 --index mpa_vJun23_CHOCOPhlAnSGB_202403 --input_type fastq --nproc 8 --samout subsampled_20k_1.sam.bz2 /var/lib/cwl/stgf4975a7e-f423-4d47-8d04-7cacfee52f12/subsampled_20k_1.fq,/var/lib/cwl/stgd10437da-60cc-4fc6-ab15-c266678149a6/subsampled_20k_2.fq subsampled_20k_1_profile.txt
 #37475 reads processed
 #SampleID	Metaphlan_Analysis
 #clade_name	NCBI_tax_id	relative_abundance	additional_species
