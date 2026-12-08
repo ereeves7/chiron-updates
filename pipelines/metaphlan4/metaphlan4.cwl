@@ -8,7 +8,7 @@ requirements:
 
 hints:
   - class: DockerRequirement
-    dockerPull: metaphlan-new:latest
+    dockerImageId: metaphlan4:latest
 
 arguments:
   - position: 1

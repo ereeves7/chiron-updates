@@ -1,9 +1,9 @@
-FROM condaforge/miniforge3:latest
+FROM metaphlan4:latest
 
 RUN conda install -y \
       -c conda-forge \
       -c bioconda \
-      metaphlan=4.1.1 \
+      humann=3.9 \
     && conda clean -afy
 
 ENV MPA_DB_DIR=/db

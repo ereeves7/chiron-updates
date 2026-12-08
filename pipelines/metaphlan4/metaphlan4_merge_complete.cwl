@@ -5,7 +5,7 @@ class: Workflow
 
 requirements:
   - class: DockerRequirement
-    dockerPull: metaphlan-new:latest
+    dockerImageId: metaphlan4:latest
   - class: ScatterFeatureRequirement
   - class: StepInputExpressionRequirement
   - class: InlineJavascriptRequirement

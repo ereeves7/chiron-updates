@@ -2,8 +2,8 @@
 
 IMAGE_VERSION='1.0.0'
 
-docker rmi -f metaphlan-new
-docker build --no-cache -t metaphlan-new:latest -t metaphlan-new:${IMAGE_VERSION} .
+docker rmi -f metaphlan4
+docker build --no-cache -t metaphlan4:latest -t metaphlan4${IMAGE_VERSION} .
 docker images
 
 echo "If ready for release, run: "

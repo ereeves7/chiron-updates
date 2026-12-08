@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-IMAGE="metaphlan-new:latest"
+IMAGE="metaphlan4:latest"
 DB_INDEX="mpa_vJun23_CHOCOPhlAnSGB_202403"
 DEFAULT_DB_DIR="$HOME/.cache/metaphlan/$DB_INDEX"
 DB_DIR="${1:-$DEFAULT_DB_DIR}"
