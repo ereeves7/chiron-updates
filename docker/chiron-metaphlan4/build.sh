@@ -7,5 +7,5 @@ docker build --no-cache -t metaphlan4:latest -t metaphlan4${IMAGE_VERSION} .
 docker images
 
 echo "If ready for release, run: "
-echo "  docker push libbyreevesjhu/chiron-metaphlan"
+echo "  docker push libbyreeves/chiron-metaphlan"
 echo "  docker push libbyreeves/chiron-metaphlan:${IMAGE_VERSION}"
