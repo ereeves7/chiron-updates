@@ -10,11 +10,6 @@ hints:
   - class: DockerRequirement
     dockerImageId: humann3:latest
 
-# cwltool --outdir /path/to/final_results workflow.cwl inputs.yaml
-#         humann_config --update database_folders protein "$(inputs.protein_db_dir.path)"
-#       humann_config --update database_folders nucleotide "$(inputs.nucleotide_db_dir.path)"
-#        humann_config --update database_folders utility_mapping "$(inputs.utility_db_dir.path)"
-
 arguments:
   - valueFrom: |
         set -euo pipefail

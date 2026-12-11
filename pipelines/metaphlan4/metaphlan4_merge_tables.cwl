@@ -8,7 +8,7 @@ requirements:
 
 hints:
   - class: DockerRequirement
-    dockerPull: umigs/chiron-phlan
+    dockerImageId: chiron-metaphlan4:latest
 
 inputs:
   input_tables:

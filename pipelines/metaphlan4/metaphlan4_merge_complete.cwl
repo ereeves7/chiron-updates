@@ -1,6 +1,6 @@
 #!/usr/bin/env cwl-runner
 cwlVersion: v1.2
-label: Complete HMP Cloud Pilot Metaphlan merge workflow
+label: Metaphlan4 running and merging workflow
 class: Workflow
 
 requirements:
