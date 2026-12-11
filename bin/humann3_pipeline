@@ -15,6 +15,7 @@ import yaml
 import os
 import subprocess
 import shutil
+from pathlib import Path
 
 CWL_WORKFLOW = os.path.dirname(os.path.realpath(sys.path[0])) + "/pipelines/humann3/humann3_multiple.cwl"
 
@@ -80,7 +81,10 @@ def concatenate_files(file_array_list):
         if len(array) < 1:
             continue
         if len(array) > 1:
-            combined_file_name = str(idx) + COMBINED_INPUT_FILE_SUFFIX
+            tmpdir = get_tmpdir()
+            combined_file_name = tmpdir + "/" + str(idx) + COMBINED_INPUT_FILE_SUFFIX
+            output_dir = Path(tmpdir)
+            output_dir.mkdir(parents=True, exist_ok=True)
             with open(combined_file_name, 'wb') as out_f:
                 for input_file in array:
                     with open(input_file, 'rb') as in_f:
