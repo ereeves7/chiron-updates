@@ -8,7 +8,7 @@ requirements:
 
 hints:
   - class: DockerRequirement
-    dockerImageId: metaphlan4:latest
+    dockerImageId: chiron-metaphlan4:latest
 
 arguments:
   - position: 1

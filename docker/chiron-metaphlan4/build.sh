@@ -2,10 +2,10 @@
 
 IMAGE_VERSION='1.0.0'
 
-docker rmi -f metaphlan4
-docker build --no-cache -t metaphlan4:latest -t metaphlan4${IMAGE_VERSION} .
+docker rmi -f chiron-metaphlan4
+docker build --no-cache --platform linux/amd64 -t chiron-metaphlan4:latest -t chiron-metaphlan4:${IMAGE_VERSION} .
 docker images
 
 echo "If ready for release, run: "
-echo "  docker push libbyreeves/chiron-metaphlan"
-echo "  docker push libbyreeves/chiron-metaphlan:${IMAGE_VERSION}"
+echo "  docker push libbyreeves/chiron-metaphlan4"
+echo "  docker push libbyreeves/chiron-metaphlan4:${IMAGE_VERSION}"

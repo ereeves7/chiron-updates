@@ -5,7 +5,7 @@ class: Workflow
 
 requirements:
   - class: DockerRequirement
-    dockerImageId: metaphlan4:latest
+    dockerImageId: chiron-metaphlan4:latest
   - class: ScatterFeatureRequirement
   - class: StepInputExpressionRequirement
   - class: InlineJavascriptRequirement

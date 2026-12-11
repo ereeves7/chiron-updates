@@ -1,0 +1,136 @@
+# Pathway	subsampled_20k_all_Coverage
+UNMAPPED	1.0000000000
+UNINTEGRATED	1.0000000000
+UNINTEGRATED|g__Bacteroides.s__Bacteroides_dorei	1.0000000000
+UNINTEGRATED|g__Bacteroides.s__Bacteroides_ovatus	1.0000000000
+UNINTEGRATED|g__Bacteroides.s__Bacteroides_uniformis	1.0000000000
+UNINTEGRATED|g__Parabacteroides.s__Parabacteroides_merdae	1.0000000000
+UNINTEGRATED|unclassified	1.0000000000
+DTDPRHAMSYN-PWY: dTDP-&beta;-L-rhamnose biosynthesis	0.9237412566
+DTDPRHAMSYN-PWY: dTDP-&beta;-L-rhamnose biosynthesis|g__Bacteroides.s__Bacteroides_ovatus	0.8386348942
+DTDPRHAMSYN-PWY: dTDP-&beta;-L-rhamnose biosynthesis|g__Bacteroides.s__Bacteroides_dorei	0.6611702120
+DTDPRHAMSYN-PWY: dTDP-&beta;-L-rhamnose biosynthesis|unclassified	0.1137369252
+PWY-6609: adenine and adenosine salvage III	0.9347777791
+PWY-6609: adenine and adenosine salvage III|g__Bacteroides.s__Bacteroides_ovatus	0.8195082555
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I	0.8726642241
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I|g__Bacteroides.s__Bacteroides_ovatus	0.2700313553
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II	0.8565957376
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|g__Bacteroides.s__Bacteroides_dorei	0.3883159519
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|g__Bacteroides.s__Bacteroides_ovatus	0.2285005754
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|g__Parabacteroides.s__Parabacteroides_merdae	0.2717981085
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|g__Bacteroides.s__Bacteroides_uniformis	0.4303995090
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis	0.8565957376
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|g__Bacteroides.s__Bacteroides_dorei	0.3883159519
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|g__Bacteroides.s__Bacteroides_ovatus	0.2285005754
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|g__Parabacteroides.s__Parabacteroides_merdae	0.2717981085
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|g__Bacteroides.s__Bacteroides_uniformis	0.4303995090
+HISTSYN-PWY: L-histidine biosynthesis	0.8535414538
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)	0.7467774136
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|g__Bacteroides.s__Bacteroides_ovatus	0.8738577916
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|unclassified	0.5649532822
+PYRIDOXSYN-PWY: pyridoxal 5'-phosphate biosynthesis I	0.7231387373
+PWY-1042: glycolysis IV	0.6789912712
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)	0.7218380175
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)|g__Bacteroides.s__Bacteroides_ovatus	0.4838715382
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)|g__Bacteroides.s__Bacteroides_dorei	0.4924382285
+PWY-5695: inosine 5'-phosphate degradation	0.7638732646
+PWY-5695: inosine 5'-phosphate degradation|unclassified	0.5008318517
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)	0.6898254783
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)|g__Bacteroides.s__Bacteroides_ovatus	0.4518509987
+ANAGLYCOLYSIS-PWY: glycolysis III (from glucose)	0.6579321995
+PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)	0.6927452108
+PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)|g__Bacteroides.s__Bacteroides_ovatus	0.3469201346
+PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)|g__Bacteroides.s__Bacteroides_dorei	0.4159617968
+ASPASN-PWY: superpathway of L-aspartate and L-asparagine biosynthesis	0.6902020884
+ASPASN-PWY: superpathway of L-aspartate and L-asparagine biosynthesis|g__Bacteroides.s__Bacteroides_dorei	0.6556765700
+ASPASN-PWY: superpathway of L-aspartate and L-asparagine biosynthesis|unclassified	0.5942036065
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)	0.6793203729
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)|g__Bacteroides.s__Bacteroides_ovatus	0.4672355639
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)|g__Bacteroides.s__Bacteroides_dorei	0.4411113592
+PWY-6163: chorismate biosynthesis from 3-dehydroquinate	0.6702467206
+PWY-6163: chorismate biosynthesis from 3-dehydroquinate|g__Bacteroides.s__Bacteroides_ovatus	0.5246112560
+PWY-621: sucrose degradation III (sucrose invertase)	0.6580418965
+PWY-621: sucrose degradation III (sucrose invertase)|g__Bacteroides.s__Bacteroides_ovatus	0.2719337889
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I	0.6822741786
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I|g__Bacteroides.s__Bacteroides_dorei	0.5719226517
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)	0.6455165516
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)|g__Bacteroides.s__Bacteroides_ovatus	0.4447783561
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)|g__Bacteroides.s__Bacteroides_dorei	0.4309769962
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II	0.6631563542
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_dorei	0.6810108684
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II	0.6631563542
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_dorei	0.6810108684
+PWY-7221: guanosine ribonucleotides de novo biosynthesis	0.6676211180
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Bacteroides.s__Bacteroides_dorei	0.5176002174
+PWY0-845: superpathway of pyridoxal 5'-phosphate biosynthesis and salvage	0.6358386342
+ARO-PWY: chorismate biosynthesis I	0.6122476733
+PWY-5686: UMP biosynthesis I	0.5627922725
+PWY-7790: UMP biosynthesis II	0.5627922725
+PWY-7790: UMP biosynthesis II|g__Bacteroides.s__Bacteroides_ovatus	0.3574451921
+PWY-7791: UMP biosynthesis III	0.5627922725
+PWY-7953: UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)	0.5856515479
+PWY-7953: UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)|g__Bacteroides.s__Bacteroides_dorei	0.4115038740
+PWY-7953: UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)|g__Bacteroides.s__Bacteroides_ovatus	0.2815843649
+TRNA-CHARGING-PWY: tRNA charging	0.5676577722
+RHAMCAT-PWY: L-rhamnose degradation I	0.5872097064
+RHAMCAT-PWY: L-rhamnose degradation I|g__Bacteroides.s__Bacteroides_ovatus	0.7289735823
+PWY-7229: superpathway of adenosine nucleotides de novo biosynthesis I	0.4710105678
+PWY-6126: superpathway of adenosine nucleotides de novo biosynthesis II	0.4841043840
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I	0.5301252688
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I|g__Bacteroides.s__Bacteroides_ovatus	0.6795186084
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)	0.5019195017
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|unclassified	0.3209610755
+PWY-6151: S-adenosyl-L-methionine salvage I	0.5053973733
+PWY-5384: sucrose degradation IV (sucrose phosphorylase)	0.4560302492
+PWY-5384: sucrose degradation IV (sucrose phosphorylase)|g__Bacteroides.s__Bacteroides_ovatus	0.3844412572
+PWY-5384: sucrose degradation IV (sucrose phosphorylase)|unclassified	0.3334444331
+PWY-5941: glycogen degradation II	0.4130536876
+PWY-5941: glycogen degradation II|unclassified	0.5546928297
+PWY0-162: superpathway of pyrimidine ribonucleotides de novo biosynthesis	0.3354804602
+COBALSYN-PWY: superpathway of adenosylcobalamin salvage from cobinamide I	0.3283467962
+PWY-6123: inosine-5'-phosphate biosynthesis I	0.3632278814
+PWY-7238: sucrose biosynthesis II	0.3795978469
+PWY-7238: sucrose biosynthesis II|unclassified	0.8228975592
+PWY-7238: sucrose biosynthesis II|g__Bacteroides.s__Bacteroides_uniformis	0.3988311059
+PANTO-PWY: phosphopantothenate biosynthesis I	0.3290053086
+PANTO-PWY: phosphopantothenate biosynthesis I|g__Bacteroides.s__Bacteroides_ovatus	0.3503331091
+PWY-5659: GDP-mannose biosynthesis	0.3340926522
+PWY-5973: cis-vaccenate biosynthesis	0.3356594079
+PWY-5973: cis-vaccenate biosynthesis|g__Bacteroides.s__Bacteroides_ovatus	0.4132140612
+PWY-6124: inosine-5'-phosphate biosynthesis II	0.3247441516
+PWY-3841: folate transformations II (plants)	0.2425581688
+HISDEG-PWY: L-histidine degradation I	0.2946290571
+HISDEG-PWY: L-histidine degradation I|g__Bacteroides.s__Bacteroides_ovatus	0.3588004650
+HISDEG-PWY: L-histidine degradation I|g__Bacteroides.s__Bacteroides_dorei	0.2743001173
+PWY-7977: L-methionine biosynthesis IV	0.3326828626
+PANTOSYN-PWY: superpathway of coenzyme A biosynthesis I (bacteria)	0.2378126470
+PWY-7185: UTP and CTP dephosphorylation I	0.2363974329
+PWY-7185: UTP and CTP dephosphorylation I|unclassified	0.7591494269
+BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched chain amino acid biosynthesis	0.2091777958
+VALSYN-PWY: L-valine biosynthesis	0.2347314087
+VALSYN-PWY: L-valine biosynthesis|g__Parabacteroides.s__Parabacteroides_merdae	0.4542840571
+VALSYN-PWY: L-valine biosynthesis|g__Bacteroides.s__Bacteroides_dorei	0.3925395541
+PWY-7663: gondoate biosynthesis (anaerobic)	0.2892198362
+PWY-7663: gondoate biosynthesis (anaerobic)|g__Bacteroides.s__Bacteroides_ovatus	0.3647828724
+PWY-5097: L-lysine biosynthesis VI	0.1719590208
+PWY-5030: L-histidine degradation III	0.2058593846
+PWY-5030: L-histidine degradation III|g__Bacteroides.s__Bacteroides_ovatus	0.3829069841
+PWY-6700: queuosine biosynthesis I (de novo)	0.1903752598
+PWY-6700: queuosine biosynthesis I (de novo)|g__Bacteroides.s__Bacteroides_dorei	0.5598745557
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)	0.1809624061
+THRESYN-PWY: superpathway of L-threonine biosynthesis	0.1811060554
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)	0.1643319590
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)|g__Bacteroides.s__Bacteroides_ovatus	0.4366239310
+PWY-7851: coenzyme A biosynthesis II (eukaryotic)	0.1643319590
+COA-PWY-1: superpathway of coenzyme A biosynthesis III (mammals)	0.1716532772
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I	0.1754916679
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I|g__Bacteroides.s__Bacteroides_ovatus	0.3933202928
+PWY-5103: L-isoleucine biosynthesis III	0.1455662435
+PWY-6731: starch degradation III	0.1298444583
+HSERMETANA-PWY: L-methionine biosynthesis III	0.1351297087
+HSERMETANA-PWY: L-methionine biosynthesis III|unclassified	0.5438968499
+GLYCOCAT-PWY: glycogen degradation I	0.0473857901
+PWY-I9: L-cysteine biosynthesis VI (from L-methionine)	0.0387389914
+PWY-5100: pyruvate fermentation to acetate and lactate II	0.0156397282
+PWY-5100: pyruvate fermentation to acetate and lactate II|unclassified	0.4679389165
+PWY-7208: superpathway of pyrimidine nucleobases salvage	0.0000441382

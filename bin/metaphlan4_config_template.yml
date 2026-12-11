@@ -1,6 +1,6 @@
 db_dir:
   class: Directory
-  path: /Users/libbyreeves/.cache/dbs/chocophlan/mpa_vJun23_CHOCOPhlAnSGB_202403
+  path: /Users/libbyreeves/.cache/dbs/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202403
 
 db_index: mpa_vJun23_CHOCOPhlAnSGB_202403
 input_type: fastq
