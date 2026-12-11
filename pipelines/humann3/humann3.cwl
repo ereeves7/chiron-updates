@@ -8,18 +8,24 @@ requirements:
 
 hints:
   - class: DockerRequirement
-    dockerImageId: chiron-humann3:latest
+    dockerImageId: humann3:latest
 
 # cwltool --outdir /path/to/final_results workflow.cwl inputs.yaml
+#         humann_config --update database_folders protein "$(inputs.protein_db_dir.path)"
+#       humann_config --update database_folders nucleotide "$(inputs.nucleotide_db_dir.path)"
+#        humann_config --update database_folders utility_mapping "$(inputs.utility_db_dir.path)"
 
 arguments:
   - valueFrom: |
-    humann_config --update database_folders protein /db/humann/uniref && \
-    humann_config --update database_folders nucleotide /db/humann/chocophlan && \
-    humann_config --update database_folders utility_mapping /db/humann/utility_mapping && \
-    humann --input $(inputs.input_file.path) --threads $(inputs.num_cores) --output . --metaphlan-options \
-        "--bowtie2db /db/metaphlan/$(inputs.metaphlan_db_dirname) --index $(inputs.metaphlan_db_index)"
-
+        set -euo pipefail
+        export PYTHONWARNINGS="ignore::SyntaxWarning"
+        humann \
+            --input "$(inputs.input_file.path)" \
+            --threads "$(inputs.num_cores)" \
+            --output . \
+            --metaphlan-options "--bowtie2db $(inputs.metaphlan_db_dir.path) --index $(inputs.metaphlan_db_index)" \
+            --nucleotide-database $(inputs.nucleotide_db_dir.path) \
+            --protein-database $(inputs.protein_db_dir.path)
 inputs:
   input_file:
     label: One FASTQ file representing the reads from a sample
@@ -30,6 +36,15 @@ inputs:
   metaphlan_db_index:
     label: Index/name of the metaphlan database to be used
     type: string
+  nucleotide_db_dir:
+    label: Local directory where the humann nucleotide database has been installed
+    type: Directory
+  protein_db_dir:
+    label: Local directory where the humann protein database has been installed
+    type: Directory
+  utility_db_dir:
+    label: Local directory where the humann utility_mapping database has been installed
+    type: Directory
   num_cores:
     type: int
     default: 8
@@ -56,4 +71,4 @@ outputs:
     outputBinding:
       glob: "*_humann_temp/*.log"
 
-baseCommand: [""]
+baseCommand: ["/bin/bash", "-c"]
