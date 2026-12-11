@@ -16,10 +16,10 @@ import os
 import subprocess
 import shutil
 
-CWL_WORKFLOW = os.path.dirname(os.path.realpath(sys.path[0])) + "/pipelines/humann3/humann3_complete.cwl"
+CWL_WORKFLOW = os.path.dirname(os.path.realpath(sys.path[0])) + "/pipelines/humann3/humann3_multiple.cwl"
 # CWL_WORKFLOW_JOIN = os.path.dirname(os.path.realpath(sys.path[0])) + "/pipelines/humann2/humann2_join_complete.cwl"
 
-COMBINED_INPUT_FILE='combined.fq'
+COMBINED_INPUT_FILE_SUFFIX='.combined.fq'
 ########
 # Main #
 ########
@@ -28,7 +28,7 @@ def main():
     # Set up options parser and help statement
     description = "Invoke a Humann3 pipeline using the Common Workflow Language"
     parser = ArgumentParser(description=description)
-    parser.add_argument("--input_file_list", "-i", help="List file containing paths to FASTQ/FASTA files from a single sample", metavar="/path/to/input.list", required=True)
+    parser.add_argument("--input_file_list", "-i", help="List file containing paths to FASTQ/FASTA files. Each line can contain multiple comma-separated files; the files on one line will be concatenated and run as a single input", metavar="/path/to/input.list", required=True)
     parser.add_argument("--config_file", "-c", help="YAML-based config file of parameters to add", metavar="/path/to/config.yml", required=True)
     parser.add_argument("--out_dir", "-o", help="Optional. Directory to stage output files.  Default is ./cwl_output", metavar="/path/to/outdir", default="./cwl_output")
 
@@ -37,8 +37,8 @@ def main():
     check_args(args, parser)
 
     yaml_dict = read_config(args.config_file)
-    inputs = read_in_list(args.input_file_list)
-    add_input_files_to_yaml(yaml_dict, inputs)
+    input_arrays = read_in_list(args.input_file_list)
+    add_input_files_to_yaml(yaml_dict, concatenate_files(input_arrays))
 
     yaml_dict['input_dir'] = {'class': 'Directory', 'path': args.out_dir}
 
@@ -68,25 +68,42 @@ def read_config(yaml_in):
 
 def read_in_list(list_in):
     """ Convert list file into list object """
-    file_list = [line.rstrip('\n') for line in open(list_in)]
-    return file_list
+    file_array_list = [line.rstrip('\n') for line in open(list_in)]
+    print(file_array_list)
+    file_array_list = [[f.strip() for f in array.split(',')] for array in file_array_list]
+    print(file_array_list)
+    return file_array_list
 
-def concatenate_files(file_list):
+def concatenate_files(file_array_list):
     """Concatenate a list of files into a single file"""
-    if len(file_list) > 1:
-        with open(COMBINED_INPUT_FILE, "wb") as out_f:
-            for input_file in file_list:
-                with open(input_file, 'rb') as in_f:
-                    shutil.copyfileobj(in_f, out_f)
-                    in_f.close()
-            out_f.close()
-        return COMBINED_INPUT_FILE
-    else:
-        return file_list[0]
+    final_file_array = []
+    for idx, array in enumerate(file_array_list):
+        if len(array) < 1:
+            continue
+        if len(array) > 1:
+            combined_file_name = str(idx) + COMBINED_INPUT_FILE_SUFFIX
+            with open(combined_file_name, 'wb') as out_f:
+                for input_file in array:
+                    with open(input_file, 'rb') as in_f:
+                        shutil.copyfileobj(in_f, out_f)
+                        in_f.close()
+                out_f.close()
+            final_file_array.append(combined_file_name)
+        else:
+            final_file_array.append(array[0])
+    return final_file_array
 
-def add_input_files_to_yaml(yaml_dict, input_file):
-    """ Join the list of input files into the existing YAML dictionary """
-    yaml_dict['input_file'] = input_file
+def add_input_files_to_yaml(yaml_dict, input_file_list):
+    # input_dict = {'class': 'File', 'path': f}
+    # dict_list.append(input_dict)
+    yaml_dict['input_file_array'] = [{'class': 'File', 'path': file_path} for file_path in input_file_list]
+    #
+    #
+    # """ Join the list of input files into the existing YAML dictionary """
+    #
+    # for input_file in input_file_list:
+    # input_dict = {'class': 'File', 'path': input_file}
+    # yaml_dict['input_file_array'] = [input_dict]
 
 def create_final_yaml_name(orig_yaml_name):
     """ Use YAML template to create final file name """
