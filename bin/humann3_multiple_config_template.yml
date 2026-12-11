@@ -18,5 +18,3 @@ utility_db_dir:
   path: /Users/libbyreeves/.cache/dbs/humann/utility_mapping
 input_type: fastq
 num_cores: 8
-humann_extra_options: --nucleotide-subject-coverage-threshold 0.0 --translated-subject-coverage-threshold 0.0
-
