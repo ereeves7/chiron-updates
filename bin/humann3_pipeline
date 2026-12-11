@@ -17,7 +17,6 @@ import subprocess
 import shutil
 
 CWL_WORKFLOW = os.path.dirname(os.path.realpath(sys.path[0])) + "/pipelines/humann3/humann3_multiple.cwl"
-# CWL_WORKFLOW_JOIN = os.path.dirname(os.path.realpath(sys.path[0])) + "/pipelines/humann2/humann2_join_complete.cwl"
 
 COMBINED_INPUT_FILE_SUFFIX='.combined.fq'
 ########
@@ -94,16 +93,8 @@ def concatenate_files(file_array_list):
     return final_file_array
 
 def add_input_files_to_yaml(yaml_dict, input_file_list):
-    # input_dict = {'class': 'File', 'path': f}
-    # dict_list.append(input_dict)
+    """Add input files (or concatenated files) to yaml dictionary"""
     yaml_dict['input_file_array'] = [{'class': 'File', 'path': file_path} for file_path in input_file_list]
-    #
-    #
-    # """ Join the list of input files into the existing YAML dictionary """
-    #
-    # for input_file in input_file_list:
-    # input_dict = {'class': 'File', 'path': input_file}
-    # yaml_dict['input_file_array'] = [input_dict]
 
 def create_final_yaml_name(orig_yaml_name):
     """ Use YAML template to create final file name """
