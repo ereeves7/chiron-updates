@@ -25,7 +25,8 @@ arguments:
             --output . \
             --metaphlan-options "--bowtie2db $(inputs.metaphlan_db_dir.path) --index $(inputs.metaphlan_db_index)" \
             --nucleotide-database $(inputs.nucleotide_db_dir.path) \
-            --protein-database $(inputs.protein_db_dir.path)
+            --protein-database $(inputs.protein_db_dir.path) \
+            $(inputs.humann_extra_options)
 inputs:
   input_file:
     label: One FASTQ file representing the reads from a sample
@@ -48,6 +49,10 @@ inputs:
   num_cores:
     type: int
     default: 8
+  humann_extra_options:
+    label: Extra options to use for humann run
+    type: string
+    default: ""
 
 outputs:
   genefamilies:

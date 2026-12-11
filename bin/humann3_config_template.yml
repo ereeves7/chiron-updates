@@ -17,4 +17,5 @@ utility_db_dir:
 input_type: fastq
 num_cores: 8
 output_file: profile.txt
+humann_extra_options: --nucleotide-subject-coverage-threshold 0.0 --translated-subject-coverage-threshold 0.0
 
