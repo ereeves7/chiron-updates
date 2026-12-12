@@ -4,3 +4,4 @@
 /dev/metaphlan4_tests/
 /dev/tmp/
 *.final.yml
+/dev/
