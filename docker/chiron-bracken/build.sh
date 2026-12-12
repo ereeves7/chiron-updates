@@ -1,11 +1,11 @@
 #!/bin/bash
 
-IMAGE_VERSION='1.0.1'
+IMAGE_VERSION='1.0.0'
 
-docker rmi -f humann3
-docker build --no-cache --platform linux/amd64 --progress=plain -t humann3:latest -t humann3:${IMAGE_VERSION} .
+docker rmi -f chiron-bracken:latest chiron-bracken:${IMAGE_VERSION}
+docker build --no-cache --platform linux/amd64 --progress=plain -t chiron-bracken:latest -t chiron-bracken:${IMAGE_VERSION} .
 docker images
 
 echo "If ready for release, run: "
-echo "  docker push libbyreeves/chiron-humann3"
-echo "  docker push libbyreeves/chiron-humann3:${IMAGE_VERSION}"
+echo "  docker push libbyreeves/chiron-bracken"
+echo "  docker push libbyreeves/chiron-bracken:${IMAGE_VERSION}"
